@@ -29,8 +29,8 @@ public class OrderController {
     @PostMapping
     public Order createOrder(@RequestBody Order o){
         Order order = new Order(
-                o.getProductId(),
                 o.getCustomerName(),
+                o.getAddress(),
                 o.getQuantity(),
                 o.getProductId()
         );
